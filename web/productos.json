@@ -263,7 +263,7 @@
             "L": 0,
             "M": 0,
             "S": 1,
-            "XL": 1
+            "XL": 0
         },
         "imagenes": [
             "img/man_ud_retro_98_home_1.webp",
@@ -624,7 +624,7 @@
         "costo_usd": 11,
         "tallas": {
             "L": 1,
-            "M": 1,
+            "M": 0,
             "S": 0,
             "XL": 1
         },
@@ -641,10 +641,10 @@
         "precio": 120000,
         "costo_usd": 15,
         "tallas": {
-            "L": 0,
+            "L": 1,
             "M": 1,
             "S": 0,
-            "XL": 1
+            "XL": 0
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/1780533513520_14.webp",
@@ -749,7 +749,7 @@
         "precio": 110000,
         "costo_usd": 14,
         "tallas": {
-            "L": 4,
+            "L": 3,
             "M": 2,
             "S": 0,
             "XL": 2
@@ -1147,10 +1147,10 @@
         "precio": 120000,
         "costo_usd": 18,
         "tallas": {
-            "L": 0,
-            "M": 1,
+            "L": 1,
+            "M": 2,
             "S": 0,
-            "XL": 0
+            "XL": 1
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/camiseta-manchester-united-2007-2008-local-manga-larga-cristiano-ronaldo-retro/1785103655862-1.webp",
@@ -1184,9 +1184,9 @@
         "costo_usd": 18,
         "tallas": {
             "L": 0,
-            "M": 0,
+            "M": 1,
             "S": 0,
-            "XL": 0
+            "XL": 1
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/camiseta-retro-barcelona-2005-2006-local-final-champions-league-manga-larga/1785432921971-1.webp",
@@ -1237,7 +1237,7 @@
         "precio": 99000,
         "costo_usd": 11,
         "tallas": {
-            "L": 1,
+            "L": 0,
             "M": 1,
             "S": 0,
             "XL": 1
@@ -1468,7 +1468,7 @@
         "precio": 110000,
         "costo_usd": 14,
         "tallas": {
-            "L": 1,
+            "L": 0,
             "M": 0,
             "S": 0,
             "XL": 0
@@ -1614,7 +1614,8 @@
             "L": 0,
             "M": 0,
             "S": 0,
-            "XL": 0
+            "XL": 0,
+            "XXL": 0
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/camiseta-argentina-2022-local/1793159263421-1.webp",
@@ -1629,7 +1630,7 @@
         "precio": 120000,
         "costo_usd": 15,
         "tallas": {
-            "L": 0,
+            "L": 1,
             "M": 0,
             "S": 0,
             "XL": 0
@@ -1665,7 +1666,7 @@
         "precio": 110000,
         "costo_usd": 14,
         "tallas": {
-            "L": 0,
+            "L": 1,
             "M": 0,
             "S": 0,
             "XL": 0
@@ -1686,7 +1687,7 @@
             "L": 0,
             "M": 0,
             "S": 0,
-            "XL": 0
+            "XL": 1
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/pedido8-fiorentina-tienda/1793161805279-1.webp",
@@ -1722,7 +1723,8 @@
             "L": 0,
             "M": 0,
             "S": 0,
-            "XL": 0
+            "XL": 0,
+            "XXL": 1
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/camiseta-napoli-manga-larga-25-26-pre-partido/1793160102155-2.webp",
@@ -1773,10 +1775,10 @@
         "precio": 110000,
         "costo_usd": 17,
         "tallas": {
-            "L": 0,
-            "M": 0,
+            "L": 2,
+            "M": 2,
             "S": 0,
-            "XL": 0
+            "XL": 2
         },
         "imagenes": [
             "https://nlnrdtcgbdkzfzwnsffp.supabase.co/storage/v1/object/public/product-images/pedido8-nacional-local-tienda/1793161800803-1.webp",
